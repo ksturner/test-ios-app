@@ -25,19 +25,19 @@ bun run dev:mobile
 Start the server so it is reachable on your local network:
 
 ```bash
-HOST=0.0.0.0 PORT=3001 bun run dev:server
+HOST=0.0.0.0 PORT=3021 bun run dev:server
 ```
 
 Then start Expo with your Mac's LAN IP as the API base URL:
 
 ```bash
-EXPO_PUBLIC_API_BASE_URL=http://YOUR_MAC_IP:3001 bun run dev:mobile
+EXPO_PUBLIC_API_BASE_URL=http://YOUR_MAC_IP:3021 bun run dev:mobile
 ```
 
 Example:
 
 ```bash
-EXPO_PUBLIC_API_BASE_URL=http://192.168.1.25:3001 bun run dev:mobile
+EXPO_PUBLIC_API_BASE_URL=http://192.168.1.25:3021 bun run dev:mobile
 ```
 
 The iOS app calls `GET /health` on launch and shows:

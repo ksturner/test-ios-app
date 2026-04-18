@@ -1,4 +1,4 @@
-const port = Number(process.env.PORT ?? 3001);
+const port = Number(process.env.PORT ?? 3021);
 const hostname = process.env.HOST ?? "0.0.0.0";
 
 const server = Bun.serve({
