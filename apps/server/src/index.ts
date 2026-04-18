@@ -1,6 +1,8 @@
 const port = Number(process.env.PORT ?? 3001);
+const hostname = process.env.HOST ?? "0.0.0.0";
 
 const server = Bun.serve({
+  hostname,
   port,
   fetch(req) {
     const url = new URL(req.url);
@@ -19,4 +21,4 @@ const server = Bun.serve({
   },
 });
 
-console.log(`Server listening on http://localhost:${server.port}`);
+console.log(`Server listening on http://${hostname}:${server.port}`);
